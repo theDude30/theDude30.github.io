@@ -1,0 +1,19 @@
+# Apps by Tzahi Bergman
+
+> iPhone apps made by one developer. No subscriptions and no ads. Prices are US prices.
+
+## Apps
+
+- [Grumbly: Fasting Timer](https://thedude30.github.io/grumbly/): An intermittent fasting timer for iPhone and Apple Watch: 16:8, OMAD and every plan up to 72 hours. No subscription, no ads, no account. Price: Free; 6.99 USD once unlocks everything. Needs iOS 26 or later. App Store: https://apps.apple.com/app/id6841515900
+- [BigKeys Large Key Keyboard](https://thedude30.github.io/bigkeys/): An iPhone keyboard with keys up to three times the size of Apple's, for seniors, low vision, shaky hands and large fingers. No subscription, no ads. Price: 5.99 USD once. Needs iOS 16 or later. App Store: https://apps.apple.com/app/id6802582321
+- [Hear & Keep: Sermon Notes](https://thedude30.github.io/hearkeep/): Transcribes the sermon on your iPhone and shows each Bible verse as it's read. No subscription, no ads, no account. Price: First three sermons free; one purchase unlocks recording for life. Needs iOS 27 or later. App Store: https://apps.apple.com/app/id6831945245
+- [StepWork Journal](https://apps.apple.com/app/id6824822633): A private journal for the written work of the 12 steps: the 4th step inventory, the read-through with your sponsor and a nightly 10th step review. No subscription, no account, no ads. Price: 6.99 USD once. Needs iOS 18 or later. App Store: https://apps.apple.com/app/id6824822633
+- [Knot Coach: Learn to Tie Knots](https://apps.apple.com/app/id6827451939): Learn to tie knots a little at a time, with a check after each part, for boating, camping, climbing, fishing and around the house. Price: Free. Needs iOS 26 or later. App Store: https://apps.apple.com/app/id6827451939
+
+## Privacy
+
+- [Grumbly: Fasting Timer privacy policy](https://thedude30.github.io/grumbly/privacy/)
+- [BigKeys Large Key Keyboard privacy policy](https://thedude30.github.io/bigkeys-privacy/)
+- [Hear & Keep: Sermon Notes privacy policy](https://thedude30.github.io/hearkeep/privacy/)
+- [StepWork Journal privacy policy](https://thedude30.github.io/stepwork-privacy/)
+- [Knot Coach: Learn to Tie Knots privacy policy](https://thedude30.github.io/knotcoach-privacy/)
