@@ -1,0 +1,12 @@
+/* Shared by the app pages in this site; each page sets its own colours. */
+:root{color-scheme:light dark}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 -apple-system,system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}a{color:var(--accent)}
+header{background:var(--hero);color:#fff;text-align:center;padding:52px 0 44px}
+header img{width:112px;height:112px;border-radius:25px}header h1{font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.1;margin:.35em 0 .3em}
+.lead{max-width:34em;margin:0 auto 1.4em;font-size:1.15rem}.price{font-size:.95rem;opacity:.85;margin:.9em 0 0}
+.get{display:inline-block;background:#fff;color:#111;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 22px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:36px 0 12px}.shots img{width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}
+@media(max-width:640px){.shots{grid-template-columns:1fr 1fr}}
+h2{font-size:1.6rem;line-height:1.25;margin:1.7em 0 .4em}h3{font-size:1.1rem;margin:1.3em 0 .2em}p{margin:.3em 0 .8em}
+main ul{padding-left:1.2em}li{margin:.35em 0}footer{border-top:1px solid var(--rule);margin-top:44px;padding-top:20px;padding-bottom:44px;color:var(--sub);font-size:.95rem}
